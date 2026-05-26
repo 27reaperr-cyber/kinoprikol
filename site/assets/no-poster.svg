@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" preserveAspectRatio="xMidYMid slice">
+  <rect width="300" height="450" fill="#1a1a1a"/>
+  <text x="150" y="225" font-family="Georgia, serif" font-size="80" fill="#c9a96e" text-anchor="middle" font-style="italic">🎬</text>
+  <text x="150" y="290" font-family="Georgia, serif" font-size="18" fill="#a89f96" text-anchor="middle" font-style="italic">Нет постера</text>
+</svg>
